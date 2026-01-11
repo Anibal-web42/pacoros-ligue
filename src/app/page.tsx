@@ -233,7 +233,7 @@ export default function LigaManagerPage() {
                         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                             <div className="flex items-center gap-3">
                                 <Trophy className="w-8 h-8 text-yellow-500" />
-                                <CardTitle className="text-3xl font-bold font-headline">Round Robin Ranker</CardTitle>
+                                <CardTitle className="text-3xl font-bold font-headline">pacoros Ligue</CardTitle>
                             </div>
                             <AlertDialog>
                                 <AlertDialogTrigger asChild>

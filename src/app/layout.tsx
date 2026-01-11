@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Round Robin Ranker',
+  title: 'pacoros Ligue',
   description: 'A round-robin tournament manager',
 };
 
